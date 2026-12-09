@@ -33,6 +33,7 @@ Patch1:		%{name}-uninstall-memattr-protocol.patch
 URL:		https://github.com/tianocore/tianocore.github.io/wiki/OVMF
 BuildRequires:	acpica
 BuildRequires:	gcc-c++
+BuildRequires:	libstdc++-devel
 BuildRequires:	libuuid-devel
 BuildRequires:	nasm
 BuildRequires:	python3
